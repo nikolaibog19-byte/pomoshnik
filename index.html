@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Помощник всех — локальный ИИ для чата, картинок, файлов и кода</title>
+  <meta name="description" content="Помощник всех — локальный офлайн-ИИ: чат, студия изображений, разбор файлов и помощник по коду. Работает без интернета и без API-ключей." />
+  <meta name="keywords" content="помощник всех, локальный ИИ, офлайн ИИ, чат с ИИ, генерация картинок, анализ файлов, помощник по коду" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nikolaibog19-byte.github.io/-/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Помощник всех — локальный ИИ" />
+  <meta property="og:description" content="Чат, картинки, файлы и код. Работает локально, без интернета и ключей." />
+  <meta property="og:url" content="https://nikolaibog19-byte.github.io/-/" />
+  <meta name="twitter:card" content="summary" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #e8ecf5;
+      background: radial-gradient(circle at 20% 10%, #1b2a4a 0, #0b1020 45%, #05070f 100%);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 64px 20px 80px; }
+    .badge {
+      display: inline-block; padding: 5px 12px; border: 1px solid #3a4a6b;
+      border-radius: 999px; color: #9fb4dd; font-size: 13px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 54px); margin: 20px 0 10px; line-height: 1.1; }
+    .lead { font-size: 20px; color: #b9c6df; max-width: 720px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 50px; }
+    .btn {
+      display: inline-block; padding: 13px 22px; border-radius: 12px;
+      text-decoration: none; font-weight: 700;
+    }
+    .btn.primary { background: #6d8cff; color: #071024; }
+    .btn.ghost { border: 1px solid #3a4a6b; color: #cbd6ee; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: rgba(20, 28, 48, .72); border: 1px solid #2b3752;
+      border-radius: 16px; padding: 22px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 19px; }
+    .card p { margin: 0; color: #aebbD6; font-size: 15px; }
+    footer { margin-top: 56px; color: #7e8ba7; font-size: 14px; }
+    code { background: #141c30; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Локальный · Офлайн · Без ключей</span>
+    <h1>Помощник всех</h1>
+    <p class="lead">
+      Один помощник для четырёх задач: поговорить, нарисовать картинку,
+      разобрать документ и написать код. Работает на вашем компьютере —
+      без интернета, без облачных ключей и без оплаты.
+    </p>
+
+    <div class="actions">
+      <!-- ЗАМЕНИТЕ APP_URL на публичный адрес работающего приложения. -->
+      <a class="btn primary" id="appLink" href="https://github.com/nikolaibog19-byte/-">Проект на GitHub</a>
+      <a class="btn ghost" href="#features">Что умеет</a>
+    </div>
+
+    <section class="grid" id="features">
+      <div class="card">
+        <h2>💬 Чат</h2>
+        <p>Ответы с потоковым выводом, понятные объяснения и замена деления на «:» в математике.</p>
+      </div>
+      <div class="card">
+        <h2>🖼️ Картинки</h2>
+        <p>Студия изображений: описание на русском, форматы, качество и галерея с скачиванием.</p>
+      </div>
+      <div class="card">
+        <h2>📄 Файлы</h2>
+        <p>Пересказ, объяснение, перевод и правка текстов, PDF и DOCX.</p>
+      </div>
+      <div class="card">
+        <h2>💻 Код</h2>
+        <p>Генерация и объяснение кода. Ключ не обязателен — всё работает локально.</p>
+      </div>
+    </section>
+
+    <footer>
+      Сайт-визитка для поисковых систем. Само приложение доступно после входа
+      в аккаунт и не индексируется.
+    </footer>
+  </main>
+
+  <script>
+    /* Единое место, где меняется адрес приложения. */
+    const APP_URL = "https://github.com/nikolaibog19-byte/-";
+    document.getElementById("appLink").href = APP_URL;
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Помощник всех",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows",
+    "description": "Локальный ИИ-помощник для чата, картинок, файлов и кода.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" }
+  }
+  </script>
+</body>
+</html>
