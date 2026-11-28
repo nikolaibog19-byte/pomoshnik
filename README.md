@@ -6,22 +6,24 @@
 
 ## Где она сейчас
 
-Сайт уже опубликован через GitHub Pages:
+Сайт уже опубликован через GitHub Pages: **[pomoshnik](https://pomoshnikai.github.io/pomoshnik/)**.
+
+Полный адрес для вставки в Search Console и Яндекс Вебмастер:
 
 ```text
-https://nikolaibog19-byte.github.io/pomoshnik/
+https://pomoshnikai.github.io/pomoshnik/
 ```
 
 Исходники лежат в публичном репозитории:
 
 ```text
-https://github.com/nikolaibog19-byte/pomoshnik
+https://github.com/pomoshnikAI/pomoshnik
 ```
 
-В файлах уже прописаны правильные адреса: `canonical`, `og:url`, `APP_URL`,
-`robots.txt` и `sitemap.xml`. Кнопка «Проект на GitHub» ведёт в репозиторий —
-публичного адреса работающего приложения пока нет. Если он появится, поменяйте
-`APP_URL` в `index.html` на ссылку приложения.
+В файлах уже прописаны правильные адреса: `canonical`, `og:url`, `robots.txt`
+и `sitemap.xml`. Кнопки «Проект на GitHub» на витрине больше нет — она убрана
+по просьбе пользователя. Если позже появится публичный адрес работающего
+приложения, добавьте его в `index.html` вместо кнопки «Скоро будет».
 
 Сверху страницы вместо кнопки скачивания написано **«Лаунчер скоро будет»**,
 в центре — **«Скоро будет»**.
@@ -31,19 +33,22 @@ https://github.com/nikolaibog19-byte/pomoshnik
 
 ## Как добавить в поисковые системы
 
-1. **Google Search Console** → добавьте сайт `https://nikolaibog19-byte.github.io/pomoshnik/`
+Подробная пошаговая инструкция с обоими способами подтверждения владения —
+в файле `ПОИСКОВЫЕ_СИСТЕМЫ.md`. Кратко:
+
+1. **Google Search Console** → добавьте сайт `https://pomoshnikai.github.io/pomoshnik/`
    → подтвердите владение (проще всего через HTML-файл в репозитории) →
    **URL-инспекция** → введите адрес → **Запросить индексацию**.
 2. **Яндекс Вебмастер** → добавьте сайт → подтвердите владение →
    **Индексирование → Перепроверить ссылки** (или «Проверить URL»).
-3. Укажите `https://nikolaibog19-byte.github.io/pomoshnik/sitemap.xml`
+3. Укажите `https://pomoshnikai.github.io/pomoshnik/sitemap.xml`
    в настройках обоих сервисов.
 
 Индексация занимает от нескольких часов до нескольких недель.
 
 ## Если нужно переехать на другой адрес
 
-Замените `nikolaibog19-byte.github.io/pomoshnik` во всех файлах папки на новый
+Замените `pomoshnikai.github.io/pomoshnik` во всех файлах папки на новый
 адрес и залейте изменения в репозиторий. GitHub Pages обновится сам.
 
 ## Важно
